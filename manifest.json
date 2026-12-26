@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "General Recommendation Extension",
+  "verison": "1.0",
+  "description": "A mini extension that will grant the user random recommendtions (specifically anime/manga)",
+  "icon": {
+    "16": "resources/dice.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "resources/dice.png"
+    }
+  },
+  "host_permissions": [
+    "https://api.tenrai.org/v1/*"
+  ],
+  "command": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+0",
+        "mac": "Cammand+Shift+0"
+      },
+      "description": "Activates randomizer for media",
+      "global": true
+    }
+  }
+}
