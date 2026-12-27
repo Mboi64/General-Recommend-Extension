@@ -1,16 +1,27 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Random Anime Recommendation</title>
-</head>
-<body>
-    <div id="media-container"></div>
+  </head>
+  <style>
+    html {
+      padding: 0;
+      margin: 0;
+    }
+    body {
+      width: 300px;
+      height: 500px;
+      padding: 12px;
+    }
+  </style>
+  <body>
     <div id="button-container">
-        <button id="generate-random-anime">Random Show</button>
-        <button id="generate-random-manga">Random Manga</button>
-    </body>
-</body>
-<script src="../scripting/script.js"></script>
+      <button id="generate-random-anime">Random Show</button>
+      <button id="generate-random-manga">Random Manga</button>
+    </div>
+    <div id="media-container"></div>
+  </body>
+  <script src="../scripting/script.js"></script>
 </html>
