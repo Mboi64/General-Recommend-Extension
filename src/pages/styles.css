@@ -1,0 +1,15 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  width: 360px;
+  height: 560px;
+  padding: 12px;
+}
+
+#filtered-img,
+#filtered-syno {
+  filter: blur(10px);
+}
